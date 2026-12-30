@@ -17,6 +17,12 @@ Utiliser ce skill pour cadrer la mesure produit d'une application web, mobile ou
 - Exclure comptes de test, utilisateurs internes, bots et événements rejoués.
 
 ## 3. Rigueur de calcul des cohortes et de la rétention
+- Toujours formuler la question d'analyse au format **SMART** (*Specific, Measurable, Action-oriented, Relevant, Time-bound*) avant d'extraire les chiffres.
 - Toujours afficher **numérateur**, **dénominateur**, **fenêtre temporelle** et **couverture** (ex. pourcentage d'événements client réconciliés avec la base serveur).
 - Pour la rétention (J+1 / J+7 / J+30 ou retour périodique/saisonnier), compter uniquement les utilisateurs ayant eu une période suivante **complètement écoulée et accessible** ; marquer toute cohorte immature comme **indéterminée**.
 - Rapporter séparément les segments sans offre disponible ou bloqués par une contrainte externe, et fixer le **seuil de décision** avant de regarder le résultat.
+
+## 4. Partage, Visualisation & Data Storytelling (*Share → Act*)
+- **Adapter le choix de graphique à la question** : courbe temporelle pour une tendance, barres horizontales triées pour une comparaison ou un entonnoir, heatmap pour une matrice de cohortes, nuage de points pour une relation entre deux variables — éviter les camemberts surchargés et les doubles axes trompeurs.
+- **Honnêteté visuelle** : axes commençant à zéro pour les barres, unités et période visibles dans le titre, titre formulé comme un **enseignement clé** (*« 68 % des inscrits décrochent avant la création du 1er client »*) plutôt qu'un intitulé passif (*« Graphique d'activation »*).
+- **Vérification anti-biais** : rappeler explicitement la différence entre **corrélation et causalité**, et signaler tout biais d'échantillonnage, de confirmation ou d'interprétation avant de recommander une action.

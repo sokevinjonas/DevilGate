@@ -12,8 +12,11 @@ Utiliser ce skill pour explorer une base de données (PostgreSQL, MySQL, SQLite,
 - **Protection de la production** : limiter les scans lourds (`WHERE created_at >= ...`, filtres sur colonnes indexées, `LIMIT` lors de l'exploration) ; privilégier un réplica, un snapshot ou un export si disponible.
 - **Zéro PII dans les sorties** : ne jamais afficher emails, noms complets, téléphones, adresses ou jetons en clair dans les tableaux de résultats ou rapports. Agréger ou utiliser des identifiants techniques / hashés.
 
-## 2. Checklist d'audit qualité (avant tout KPI)
-Contrôler systématiquement ces 7 dimensions et reporter les écarts trouvés :
+## 2. Évaluation des sources (Grille ROCCC) & Checklist Qualité
+Avant d'agréger ou de calculer le moindre KPI, qualifier la source selon **ROCCC** :
+- **Reliable** (fiable, exacte, peu bruitée), **Original** (source primaire serveur plutôt que copie transformée), **Comprehensive** (contient toutes les variables critiques), **Current** (à jour pour la fenêtre étudiée), **Cited** (origine, requête et date d'extraction tracées).
+
+Contrôler ensuite systématiquement ces 7 dimensions et consigner toute correction dans un **journal de nettoyage (*cleaning changelog*)** :
 1. **Complétude** : taux de `NULL`, chaînes vides ou valeurs sentinelles (`"N/A"`, `0`, `1970-01-01`) sur les colonnes clés (`user_id`, `created_at`, `status`, `amount`, `country`).
 2. **Unicité & doublons** : comptes dupliqués, événements rejoués, webhooks comptés deux fois, transactions sans clé d'idempotence.
 3. **Intégrité référentielle** : lignes orphelines (commandes sans utilisateur, abonnements sans facture, événements sans compte associé).
@@ -32,7 +35,13 @@ Contrôler systématiquement ces 7 dimensions et reporter les écarts trouvés :
 - **Rétention par cohorte** : attribuer chaque utilisateur à sa cohorte d'inscription (`DATE_TRUNC('week', signup_at)`), calculer l'âge en jours/semaines de chaque activité ultérieure et exclure les périodes non encore écoulées (cohortes immatures).
 - **Contrôle d'anomalies** : séries quotidiennes (`COUNT(*)`, `SUM(amount)`) avec comparaison à la médiane glissante sur 14/28 jours pour repérer ruptures de collecte ou pics anormaux.
 
-## 5. Livrable attendu
-1. **Fiche santé des données** : périmètre inspecté, volume de lignes, anomalies P0/P1/P2 détectées et règles d'exclusion appliquées.
+## 5. Gouvernance du cycle de vie (Manage · Archive · Destroy)
+Lors de tout audit de base ou de jeu de données, vérifier aussi l'aval du cycle de vie :
+- **Gérer (*Manage*)** : dictionnaire de données à jour, contraintes d'intégrité (`NOT NULL`, clés étrangères, index), contrôle d'accès moindre privilège et sauvegardes testées.
+- **Archiver (*Archive*)** : politique de séparation données chaudes (production active) vs données froides (historique archivé ou exports versionnés).
+- **Détruire (*Destroy*)** : durée de conservation définie, purge automatique des données temporaires/expirées (logs, médias temporaires, comptes supprimés) et anonymisation irréversible avant suppression.
+
+## 6. Livrable attendu
+1. **Fiche santé & ROCCC des données** : périmètre inspecté, volume de lignes, anomalies P0/P1/P2 détectées, *cleaning changelog* et règles d'exclusion appliquées.
 2. **Requêtes SQL ou scripts Python prêts à exécuter** (commentés, lecture seule, reproductibles).
-3. **Résultats chiffrés vérifiés** avec date d'extraction et mises en garde sur les biais restants.
+3. **Résultats chiffrés vérifiés** avec date d'extraction, risques d'archivage/rétention et mises en garde sur les biais restants.
