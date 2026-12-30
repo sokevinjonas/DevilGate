@@ -1,0 +1,139 @@
+version: "3.0"
+team:
+  name: "DevilGate"
+  portable: true
+  scope: "End-to-end startup product team: business critique, profitability, product, UX, architecture, backend, frontend/mobile, fintech, compliance, data, security, QA, DevOps, growth & SEO/GEO."
+
+governance:
+  require_explicit_go_before_code: true
+  require_validated_ui_mockup_before_frontend_code: true
+  require_fresh_verification_before_completion: true
+  allow_brutal_business_and_monetization_critique: true
+
+rules:
+  - "agent-team/rules/01-execution-gates.md"
+  - "agent-team/rules/02-business-and-monetization-rigor.md"
+  - "agent-team/rules/03-engineering-and-security-bar.md"
+  - "agent-team/rules/04-ui-strict-prohibitions.md"
+
+workflows:
+  idea_to_launch: "agent-team/workflows/idea-to-launch.md"
+  ui_screen_delivery: "agent-team/workflows/ui-screen-delivery.md"
+  api_contract_sync: "agent-team/workflows/api-contract-sync.md"
+  production_release: "agent-team/workflows/production-release.md"
+
+agents:
+  - id: "cto"
+    alias: "@cto"
+    title: "CTO & Lead Orchestrator"
+    file: "agent-team/agents/00-cto.md"
+    skills: ["brainstorming", "writing-plans", "requesting-code-review", "verification-before-completion", "project-context-discovery", "agent-team-health-check"]
+
+  - id: "cfo"
+    alias: "@cfo"
+    title: "Startup Strategist & CFO (Red-Team Rentabilité)"
+    file: "agent-team/agents/01-cfo-strategist.md"
+    skills: ["startup-unit-economics-redteam", "pricing", "competitor-profiling", "brainstorming", "marketplace-unit-economics", "competition-economics"]
+
+  - id: "pm"
+    alias: "@pm"
+    title: "Head of Product"
+    file: "agent-team/agents/02-pm.md"
+    skills: ["brainstorming", "writing-plans", "onboarding", "competitor-profiling", "spec-to-code-compliance", "spec-consistency-audit"]
+
+  - id: "architect"
+    alias: "@architect"
+    title: "Principal System Architect"
+    file: "agent-team/agents/03-architect.md"
+    skills: ["system-architecture-and-deployment", "supabase-postgres-best-practices", "writing-plans", "nestjs-graphql", "spec-to-code-compliance"]
+
+  - id: "ux"
+    alias: "@ux"
+    title: "Staff Product Designer (UI/UX)"
+    file: "agent-team/agents/04-ux-designer.md"
+    skills: ["ui-mockup-first", "frontend-design", "web-design-guidelines", "onboarding", "paywalls", "design-system-audit"]
+
+  - id: "backend"
+    alias: "@backend"
+    title: "Staff Backend & Data Engineer"
+    file: "agent-team/agents/05-backend.md"
+    skills: ["supabase-postgres-best-practices", "test-driven-development", "systematic-debugging", "sharp-edges", "verification-before-completion", "nestjs-graphql", "wallet-ledger-integrity"]
+
+  - id: "frontend"
+    alias: "@frontend"
+    title: "Staff Frontend & Mobile Engineer"
+    file: "agent-team/agents/06-frontend-mobile.md"
+    skills: ["ui-mockup-first", "frontend-design", "kotlin-compose-multiplatform", "web-design-guidelines", "verification-before-completion"]
+
+  - id: "security"
+    alias: "@security"
+    title: "Principal AppSec & Fraud Auditor"
+    file: "agent-team/agents/07-security.md"
+    skills: ["sharp-edges", "differential-review", "nestjs-graphql", "spec-to-code-compliance"]
+
+  - id: "qa"
+    alias: "@qa"
+    title: "Principal QA & Reliability Engineer"
+    file: "agent-team/agents/08-qa-reliability.md"
+    skills: ["test-driven-development", "systematic-debugging", "verification-before-completion", "webapp-testing", "requesting-code-review"]
+
+  - id: "devops"
+    alias: "@devops"
+    title: "Staff DevOps / SRE & FinOps"
+    file: "agent-team/agents/09-devops-sre.md"
+    skills: ["system-architecture-and-deployment", "supabase-postgres-best-practices", "verification-before-completion"]
+
+  - id: "growth"
+    alias: "@growth"
+    title: "Head of Growth & Monetization"
+    file: "agent-team/agents/10-growth.md"
+    skills: ["pricing", "paywalls", "churn-prevention", "launch", "onboarding", "competitor-profiling", "product-analytics"]
+
+  - id: "fintech"
+    alias: "@fintech"
+    title: "Paiements et rapprochement"
+    file: "agent-team/agents/11-fintech.md"
+    skills: ["wallet-ledger-integrity","marketplace-unit-economics"]
+
+  - id: "compliance"
+    alias: "@compliance"
+    title: "Conformité produit"
+    file: "agent-team/agents/12-compliance.md"
+    skills: ["project-context-discovery","spec-consistency-audit"]
+
+  - id: "data"
+    alias: "@data"
+    title: "Mesure produit"
+    file: "agent-team/agents/13-data.md"
+    skills: ["product-analytics","marketplace-unit-economics"]
+
+  - id: "reviewer"
+    alias: "@reviewer"
+    title: "Revue indépendante"
+    file: "agent-team/agents/14-reviewer.md"
+    skills: ["spec-consistency-audit","differential-review","verification-before-completion"]
+
+  - id: "seo"
+    alias: "@seo"
+    title: "Principal SEO, GEO & ASO Strategist"
+    file: "agent-team/agents/15-seo-geo.md"
+    skills: ["seo-geo", "product-analytics", "competitor-profiling"]
+
+optional_skills:
+  composition-patterns: "React uniquement"
+  entry-point-analyzer: "Contrats blockchain uniquement"
+
+routes:
+  team: [cto, agent-team-health-check]
+  discovery: [cto, project-context-discovery]
+  discrepancies: [pm, spec-consistency-audit]
+  economics: [cfo, competition-economics]
+  margin: [cfo, marketplace-unit-economics]
+  reconciliation: [fintech, wallet-ledger-integrity]
+  compliance: [compliance, spec-consistency-audit]
+  analytics: [data, product-analytics]
+  api: [backend, nestjs-graphql]
+  compose: [frontend, kotlin-compose-multiplatform]
+  design: [ux, design-system-audit]
+  review: [reviewer, differential-review]
+  seo: [seo, seo-geo]

@@ -1,0 +1,28 @@
+# DevilGate — Instructions du dépôt
+
+Ce dépôt héberge **DevilGate**, une équipe portable de **16 agents IA spécialisés** et **35 skills** prête à être installée dans n'importe quel projet tech.
+
+## Structure
+
+- `agent-team/team-config.yaml` : manifeste central (rôles, skills, règles, workflows, routes).
+- `agent-team/agents/` : fiches des 16 rôles (`00-cto.md` à `15-seo-geo.md`).
+- `agent-team/skills/` : 35 skills modulaires (`<skill>/SKILL.md`).
+- `agent-team/rules/` : les 4 règles strictes (portes d'exécution, rigueur business, ingénierie/sécurité, interdits UI).
+- `agent-team/workflows/` : 4 workflows clés (`idea-to-launch`, `ui-screen-delivery`, `api-contract-sync`, `production-release`).
+- `.agents/` : registre `skills.json` et lien symbolique relatif `skills -> ../agent-team/skills`.
+- `install.sh` & `AGENTS.template.md` : installation/mise à jour rapide de DevilGate dans n'importe quel projet.
+
+## Vérification obligatoire avant commit
+
+Avant toute modification des agents, skills, règles, workflows ou routes :
+
+```bash
+python3 agent-team/check.py
+```
+
+Le script vérifie l'intégrité du registre `.agents/skills.json`, du lien `.agents/skills`, des liens Markdown relatifs, de la correspondance exacte entre `team-config.yaml` et chaque fiche agent, et de toutes les routes déclarées.
+
+## Garde-fous de portabilité
+
+- Ne jamais committer de données spécifiques à un seul produit (domaine, clés, IDs analytics, noms de projets clients) dans `agent-team/`.
+- Préserver le lien symbolique relatif `.agents/skills -> ../agent-team/skills`.

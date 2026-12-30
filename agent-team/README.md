@@ -1,0 +1,63 @@
+# 🔥 DevilGate — Startup Tech & Product Agent Team (`agent-team/`)
+
+**DevilGate** est une équipe complète de **16 rôles spécialisés** + **35 skills techniques et business** conçue pour bâtir, critiquer, sécuriser, monétiser, référencer (SEO/GEO) et déployer **n'importe quel produit tech de A à Z**.
+
+> Version 3. Installer dans un projet via `./install.sh` (ou copier `agent-team/` et `.agents/` en préservant le lien relatif `.agents/skills`). Reporter dans `AGENTS.md` la procédure de lecture directe de `agent-team/team-config.yaml`. Les alias sont des rôles documentés ; leur disponibilité automatique dépend de l'hôte.
+
+---
+
+## 🧠 L'Équipe (16 rôles)
+
+| Alias | Agent | Spécialité | Fiche |
+| :--- | :--- | :--- | :--- |
+| `@cto` | **CTO & Orchestrator** | Stratégie tech, découpage, arbitrages, gouvernance des portes GO | [00-cto.md](./agents/00-cto.md) |
+| `@cfo` | **Strategist & CFO** | Red-team rentabilité, unit economics (CAC/LTV), marges, coûts cachés, Go/Pivot/Kill | [01-cfo-strategist.md](./agents/01-cfo-strategist.md) |
+| `@pm` | **Head of Product** | Vision → MVP → Roadmap, User Stories, critères d'acceptation, métriques | [02-pm.md](./agents/02-pm.md) |
+| `@architect` | **System Architect** | Architecture globale, DB, contrats API, ADR, scalabilité & FinOps | [03-architect.md](./agents/03-architect.md) |
+| `@ux` | **Product Designer** | Design systems distinctifs, **maquettes avant code**, onboarding, conversion UX | [04-ux-designer.md](./agents/04-ux-designer.md) |
+| `@backend` | **Backend & Data** | APIs, SQL/NoSQL, transactions atomiques, paiements/webhooks, workers/CRON | [05-backend.md](./agents/05-backend.md) |
+| `@frontend` | **Frontend & Mobile** | Web/Mobile, **règle Maquette validée écran par écran avant code**, perf client | [06-frontend-mobile.md](./agents/06-frontend-mobile.md) |
+| `@security` | **AppSec & Fraud** | Audit OWASP, RBAC, failles paiement/logique métier, diffs critiques | [07-security.md](./agents/07-security.md) |
+| `@qa` | **QA & Reliability** | TDD strict, debugging root-cause, tests E2E, vérification avec preuves | [08-qa-reliability.md](./agents/08-qa-reliability.md) |
+| `@devops` | **DevOps / SRE** | Docker, CI/CD, migrations zero-downtime, observabilité, FinOps cloud | [09-devops-sre.md](./agents/09-devops-sre.md) |
+| `@growth` | **Growth & Monetization** | Pricing, paywalls CRO, rétention/anti-churn, boucles virales, lancement GTM | [10-growth.md](./agents/10-growth.md) |
+| `@fintech` | **Fintech & Payments** | Paiements, wallets, rapprochement comptable et intégrité des soldes | [11-fintech.md](./agents/11-fintech.md) |
+| `@compliance` | **Compliance** | Conformité réglementaire, pays et plateformes (stores, paiement, données) | [12-compliance.md](./agents/12-compliance.md) |
+| `@data` | **Data & Product Analytics** | Cohortes, événements serveur, activation, rétention et unit economics | [13-data.md](./agents/13-data.md) |
+| `@reviewer` | **Independent Reviewer** | Revue indépendante, contre-exemples, diffs critiques et preuves | [14-reviewer.md](./agents/14-reviewer.md) |
+| `@seo` | **SEO, GEO & ASO** | Search Console, SEO technique/international, GEO (`llms.txt`, JSON-LD IA), ASO | [15-seo-geo.md](./agents/15-seo-geo.md) |
+
+## Routage et vérification
+
+Depuis la racine avec Python 3 et PyYAML, lancer `python3 agent-team/check.py` ou ajouter une route de [team-config.yaml](team-config.yaml) pour afficher la fiche et le skill. Les routes associent une tâche à un rôle principal et à une compétence. Lire uniquement les ressources utiles. La délégation dépend des permissions de la session.
+
+Exemples de routage : utiliser `discovery` pour cartographier un nouveau dépôt, `discrepancies` pour les incohérences entre specs et code, `economics` et `margin` pour la viabilité après arbitrage, `reconciliation` pour les soldes/wallets, `analytics` pour les hypothèses produit, `design` après validation produit, et `seo` pour la visibilité Google/Bing/IA. Les règles du dépôt encadrent aussi les skills importés.
+
+---
+
+## 🚦 Lois d'Airain de l'Équipe
+1. **Zéro code sans GO explicite** : toujours lire le contexte, proposer un plan vérifiable et attendre le GO.
+2. **Maquette validée avant tout code Frontend/Mobile** : `@ux` et `@frontend` proposent une maquette complète ou écran par écran ; **on ne code un écran qu'après validation explicite de sa maquette**.
+3. **Critique business sans complaisance** : `@cfo` et `@growth` challengent activement la rentabilité, le pricing et la viabilité.
+4. **Zéro « Terminé » sans preuve fraîche** : typecheck, tests et builds réellement exécutés et verts.
+
+---
+
+## 🧰 Les 35 Skills embarqués (`agent-team/skills/`)
+
+Les compétences v3 couvrent découverte du projet, cohérence des spécifications, NestJS, Compose, rapprochement, marge, compétitions, mesure produit, design, SEO/GEO et contrôle du catalogue, en complément des 24 compétences historiques. Réserver `composition-patterns` à React et `entry-point-analyzer` aux contrats blockchain.
+
+- **Discipline d'ingénierie** (*obra/superpowers*) : `brainstorming`, `writing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`
+- **Design & Frontend** (*anthropics/skills* + *vercel-labs/agent-skills* + custom) : `ui-mockup-first`, `frontend-design`, `web-design-guidelines`, `composition-patterns`, `webapp-testing`
+- **Base de données** (*supabase/agent-skills*) : `supabase-postgres-best-practices`
+- **Sécurité & Audit** (*trailofbits/skills*) : `sharp-edges`, `differential-review`, `entry-point-analyzer`, `spec-to-code-compliance`
+- **Monétisation, Pricing, Rétention, Growth & SEO/GEO** (*coreyhaines31/marketingskills* + custom) : `pricing`, `paywalls`, `churn-prevention`, `launch`, `onboarding`, `competitor-profiling`, `seo-geo`
+- **Stratégie Startup & Prod** (*Startup Playbooks*) : `startup-unit-economics-redteam`, `system-architecture-and-deployment`
+
+---
+
+## 💬 Exemples d'invocation
+- `« @cfo + @growth auditez la rentabilité et le modèle de monétisation de ce projet sans filtre »`
+- `« @ux + @frontend proposez-moi la maquette étape par étape de l'écran d'accueil avant de coder »`
+- `« @security + @qa faites un audit P0 du backend et des flux de paiement »`
+- `« @cto prépare le plan complet de déploiement en prod avec @devops »`
