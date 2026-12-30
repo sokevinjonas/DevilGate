@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="title desc">
+  <title id="title">DevilGate — Carte des 16 agents spécialisés</title>
+  <desc id="desc">Architecture de l'équipe DevilGate orchestrée par @cto autour de 4 pôles : Stratégie et Business, Produit et Design, Ingénierie et Fintech, Sécurité Qualité Ops et SEO.</desc>
+  <defs>
+    <style>
+      .bg { fill: #0B0F17; }
+      .grid { stroke: #161E2E; stroke-width: 1; }
+      .card { fill: #111827; stroke: #1E293B; stroke-width: 1.5; }
+      .card-cto { fill: #151C2C; stroke: #E11D48; stroke-width: 1.5; }
+      .pill { fill: #0B0F17; stroke: #273449; stroke-width: 1.2; }
+      .pill-accent { fill: #E11D48; }
+      .line { stroke: #334155; stroke-width: 1.5; fill: none; }
+      .line-accent { stroke: #E11D48; stroke-width: 1.5; fill: none; }
+      .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 700; letter-spacing: 1.6px; fill: #94A3B8; }
+      .heading { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 17px; font-weight: 700; fill: #F8FAFC; }
+      .sub { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 12.5px; fill: #94A3B8; }
+      .alias { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; font-weight: 700; fill: #F8FAFC; }
+      .role { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 12.5px; fill: #CBD5E1; }
+      .badge-text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1px; fill: #FFFFFF; }
+      .footer { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; letter-spacing: 1.2px; fill: #94A3B8; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" width="1200" height="620" rx="16"/>
+  <!-- Subtle Blueprint Grid -->
+  <g class="grid" opacity="0.55">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="620"/>
+    <line x1="600" y1="0" x2="600" y2="620"/>
+    <line x1="900" y1="0" x2="900" y2="620"/>
+  </g>
+
+  <!-- Header -->
+  <circle cx="48" cy="36" r="5" fill="#E11D48"/>
+  <text x="64" y="40" class="eyebrow">DEVILGATE SQUAD ARCHITECTURE — 16 SPECIALIZED ROLES</text>
+
+  <!-- Orchestrator Card (@cto) -->
+  <rect x="330" y="68" width="540" height="84" rx="12" class="card-cto"/>
+  <rect x="352" y="88" width="114" height="24" rx="12" class="pill-accent"/>
+  <text x="409" y="104" text-anchor="middle" class="badge-text">ORCHESTRATOR</text>
+  <text x="480" y="105" class="heading">@cto — CTO &amp; Lead Orchestrator</text>
+  <text x="352" y="134" class="sub">Cadrage du repo · Découpage en plans vérifiables · Gouvernance des 4 Portes GO</text>
+
+  <!-- Connector Lines from @cto to the 4 Squads -->
+  <path d="M 600 152 L 600 182" class="line-accent"/>
+  <path d="M 164 182 L 1036 182" class="line"/>
+  <path d="M 164 182 L 164 206" class="line-accent"/>
+  <path d="M 455 182 L 455 206" class="line-accent"/>
+  <path d="M 745 182 L 745 206" class="line-accent"/>
+  <path d="M 1036 182 L 1036 206" class="line-accent"/>
+
+  <!-- SQUAD 1: Business & Growth -->
+  <rect x="36" y="206" width="256" height="328" rx="12" class="card"/>
+  <rect x="56" y="226" width="216" height="26" rx="13" class="pill"/>
+  <circle cx="72" cy="239" r="4" fill="#E11D48"/>
+  <text x="86" y="243" class="eyebrow" style="font-size:10.5px;fill:#F8FAFC;">BUSINESS &amp; GROWTH</text>
+
+  <rect x="56" y="268" width="216" height="54" rx="8" class="pill"/>
+  <text x="70" y="290" class="alias">@cfo</text>
+  <text x="70" y="310" class="role">Red-Team Rentabilité &amp; Marges</text>
+
+  <rect x="56" y="332" width="216" height="54" rx="8" class="pill"/>
+  <text x="70" y="354" class="alias">@growth</text>
+  <text x="70" y="374" class="role">Pricing, Paywalls &amp; Rétention</text>
+
+  <rect x="56" y="396" width="216" height="54" rx="8" class="pill"/>
+  <text x="70" y="418" class="alias">@data</text>
+  <text x="70" y="438" class="role">Cohortes &amp; Mesure Produit</text>
+
+  <rect x="56" y="460" width="216" height="54" rx="8" class="pill"/>
+  <text x="70" y="482" class="alias">@seo</text>
+  <text x="70" y="502" class="role">SEO Technique, GEO IA &amp; ASO</text>
+
+  <!-- SQUAD 2: Product & Design -->
+  <rect x="327" y="206" width="256" height="328" rx="12" class="card"/>
+  <rect x="347" y="226" width="216" height="26" rx="13" class="pill"/>
+  <circle cx="363" cy="239" r="4" fill="#E11D48"/>
+  <text x="377" y="243" class="eyebrow" style="font-size:10.5px;fill:#F8FAFC;">PRODUCT &amp; DESIGN</text>
+
+  <rect x="347" y="268" width="216" height="70" rx="8" class="pill"/>
+  <text x="361" y="293" class="alias">@pm</text>
+  <text x="361" y="315" class="role">Vision, MVP &amp; Specs</text>
+
+  <rect x="347" y="350" width="216" height="70" rx="8" class="pill"/>
+  <text x="361" y="375" class="alias">@ux</text>
+  <text x="361" y="397" class="role">Maquettes &amp; Design System</text>
+
+  <rect x="347" y="432" width="216" height="82" rx="8" class="pill"/>
+  <text x="361" y="457" class="alias">@frontend</text>
+  <text x="361" y="479" class="role">Web &amp; Mobile (React, Compose)</text>
+  <text x="361" y="499" class="sub" style="font-size:11px;">Code après validation maquette</text>
+
+  <!-- SQUAD 3: Engineering & Fintech -->
+  <rect x="617" y="206" width="256" height="328" rx="12" class="card"/>
+  <rect x="637" y="226" width="216" height="26" rx="13" class="pill"/>
+  <circle cx="653" cy="239" r="4" fill="#E11D48"/>
+  <text x="667" y="243" class="eyebrow" style="font-size:10.5px;fill:#F8FAFC;">ENGINEERING &amp; FINTECH</text>
+
+  <rect x="637" y="268" width="216" height="54" rx="8" class="pill"/>
+  <text x="651" y="290" class="alias">@architect</text>
+  <text x="651" y="310" class="role">Architecture, DB, ADR &amp; FinOps</text>
+
+  <rect x="637" y="332" width="216" height="54" rx="8" class="pill"/>
+  <text x="651" y="354" class="alias">@backend</text>
+  <text x="651" y="374" class="role">APIs, SQL/NoSQL &amp; Transactions</text>
+
+  <rect x="637" y="396" width="216" height="54" rx="8" class="pill"/>
+  <text x="651" y="418" class="alias">@fintech</text>
+  <text x="651" y="438" class="role">Paiements, Wallets &amp; Ledger</text>
+
+  <rect x="637" y="460" width="216" height="54" rx="8" class="pill"/>
+  <text x="651" y="482" class="alias">@compliance</text>
+  <text x="651" y="502" class="role">Conformité Pays &amp; Plateformes</text>
+
+  <!-- SQUAD 4: Security, QA & Ops -->
+  <rect x="908" y="206" width="256" height="328" rx="12" class="card"/>
+  <rect x="928" y="226" width="216" height="26" rx="13" class="pill"/>
+  <circle cx="944" cy="239" r="4" fill="#E11D48"/>
+  <text x="958" y="243" class="eyebrow" style="font-size:10.5px;fill:#F8FAFC;">SECURITY, QA &amp; OPS</text>
+
+  <rect x="928" y="268" width="216" height="54" rx="8" class="pill"/>
+  <text x="942" y="290" class="alias">@security</text>
+  <text x="942" y="310" class="role">AppSec, OWASP, RBAC &amp; Fraude</text>
+
+  <rect x="928" y="332" width="216" height="54" rx="8" class="pill"/>
+  <text x="942" y="354" class="alias">@qa</text>
+  <text x="942" y="374" class="role">TDD, Root-Cause &amp; Tests E2E</text>
+
+  <rect x="928" y="396" width="216" height="54" rx="8" class="pill"/>
+  <text x="942" y="418" class="alias">@reviewer</text>
+  <text x="942" y="438" class="role">Revue Indépendante &amp; Diffs</text>
+
+  <rect x="928" y="460" width="216" height="54" rx="8" class="pill"/>
+  <text x="942" y="482" class="alias">@devops</text>
+  <text x="942" y="502" class="role">CI/CD, Zero-Downtime &amp; SRE</text>
+
+  <!-- Footer Strip -->
+  <rect x="36" y="556" width="1128" height="42" rx="10" class="card"/>
+  <text x="600" y="581" text-anchor="middle" class="footer">PORTABLE · TOOL-AGNOSTIC · 35 SKILLS · 13 ROUTES · VALIDATED BY CHECK.PY</text>
+</svg>
