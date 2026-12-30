@@ -9,10 +9,10 @@
 
 <p>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-E11D48?style=flat-square&labelColor=0B0F17" alt="License MIT" /></a>
-  <img src="https://img.shields.io/badge/Version-3.0-F8FAFC?style=flat-square&labelColor=0B0F17" alt="Version 3.0" />
+  <img src="https://img.shields.io/badge/Version-3.1-F8FAFC?style=flat-square&labelColor=0B0F17" alt="Version 3.1" />
   <img src="https://img.shields.io/badge/Agents-16_Rôles-E11D48?style=flat-square&labelColor=0B0F17" alt="16 Roles" />
-  <img src="https://img.shields.io/badge/Skills-35_Modules-1E293B?style=flat-square&labelColor=0B0F17" alt="35 Skills" />
-  <img src="https://img.shields.io/badge/Routes-13_Parcours-1E293B?style=flat-square&labelColor=0B0F17" alt="13 Routes" />
+  <img src="https://img.shields.io/badge/Skills-38_Modules-1E293B?style=flat-square&labelColor=0B0F17" alt="38 Skills" />
+  <img src="https://img.shields.io/badge/Routes-16_Parcours-1E293B?style=flat-square&labelColor=0B0F17" alt="16 Routes" />
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-10B981?style=flat-square&labelColor=0B0F17" alt="PRs Welcome" /></a>
 </p>
 
@@ -37,7 +37,7 @@
 
 La plupart des assistants IA codent trop vite, sans challenger la rentabilité, sans valider l'interface et sans prouver que tout passe réellement au build.
 
-**DevilGate** embarque dans n'importe quel dépôt une véritable équipe produit & ingénierie (**16 rôles**, **35 skills**, **4 workflows**, un validateur `check.py`) régie par une discipline non négociable : **rien ne passe en code ni en production sans franchir ses portes de contrôle**.
+**DevilGate** embarque dans n'importe quel dépôt une véritable équipe produit, data & ingénierie (**16 rôles**, **38 skills**, **4 workflows**, un validateur `check.py`) régie par une discipline non négociable : **rien ne passe en code ni en production sans franchir ses portes de contrôle**.
 
 - **Tool-agnostic & 100 % portable** — Fonctionne par lecture directe (`AGENTS.md`, `team-config.yaml`, `.agents/skills`) sur n'importe quel projet Web, Mobile, SaaS, Fintech ou API.
 - **Red-Team sans complaisance** — `@cfo`, `@growth` et `@reviewer` démontent les angles morts business, marges, sécurité et specs avant qu'ils ne coûtent cher.
@@ -78,7 +78,7 @@ La plupart des assistants IA codent trop vite, sans challenger la rentabilité, 
 | `@cto` | **CTO & Lead Orchestrator** | Cadrage, découpage, arbitrages tech et gouvernance des portes GO | [00-cto.md](./agent-team/agents/00-cto.md) |
 | `@cfo` | **Strategist & CFO** | Red-team rentabilité, unit economics (CAC/LTV), marges, Go/Pivot/Kill | [01-cfo-strategist.md](./agent-team/agents/01-cfo-strategist.md) |
 | `@growth` | **Growth & Monetization** | Pricing, paywalls CRO, rétention/anti-churn, boucles virales, GTM | [10-growth.md](./agent-team/agents/10-growth.md) |
-| `@data` | **Data & Analytics** | Événements serveur, cohortes, activation, rétention et mesure produit | [13-data.md](./agent-team/agents/13-data.md) |
+| `@data` | **Data Analyst & Scientist** | Funnels, activation/churn, audit SQL/qualité, cohortes, A/B tests & data science | [13-data.md](./agent-team/agents/13-data.md) |
 | `@seo` | **SEO, GEO & ASO** | Search Console, Bing AI Performance, SEO technique, `llms.txt`, JSON-LD, ASO | [15-seo-geo.md](./agent-team/agents/15-seo-geo.md) |
 
 ### Produit, Design & Interfaces
@@ -152,7 +152,7 @@ mon-projet/
     ├── agents/               # 16 fiches rôles
     ├── rules/                # 4 lois d'airain
     ├── workflows/            # 4 workflows bout-en-bout
-    └── skills/               # 35 skills spécialisés
+    └── skills/               # 38 skills spécialisés
 ```
 
 ---
@@ -160,15 +160,16 @@ mon-projet/
 ## 🧰 Skills, Workflows & Routes
 
 <details>
-<summary><strong>Voir les 35 skills embarqués</strong></summary>
+<summary><strong>Voir les 38 skills embarqués</strong></summary>
 
 <br/>
 
 - **Discipline d'ingénierie** : `brainstorming`, `writing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`, `project-context-discovery`, `agent-team-health-check`
+- **Data Analytics & Data Science** : `product-analytics`, `funnel-and-activation-audit`, `sql-and-data-quality-audit`, `experimentation-and-data-science`
 - **Design & Frontend / Mobile** : `ui-mockup-first`, `frontend-design`, `web-design-guidelines`, `design-system-audit`, `kotlin-compose-multiplatform`, `composition-patterns` *(React)*, `webapp-testing`
 - **Backend & Base de données** : `system-architecture-and-deployment`, `supabase-postgres-best-practices`, `nestjs-graphql`, `wallet-ledger-integrity`
 - **Sécurité, Specs & Audit** : `sharp-edges`, `differential-review`, `spec-to-code-compliance`, `spec-consistency-audit`, `entry-point-analyzer` *(contrats blockchain)*
-- **Business, Fintech, Growth & SEO/GEO** : `startup-unit-economics-redteam`, `marketplace-unit-economics`, `competition-economics`, `pricing`, `paywalls`, `churn-prevention`, `launch`, `onboarding`, `competitor-profiling`, `product-analytics`, `seo-geo`
+- **Business, Fintech, Growth & SEO/GEO** : `startup-unit-economics-redteam`, `marketplace-unit-economics`, `competition-economics`, `pricing`, `paywalls`, `churn-prevention`, `launch`, `onboarding`, `competitor-profiling`, `seo-geo`
 
 </details>
 
@@ -187,7 +188,7 @@ mon-projet/
 </details>
 
 <details>
-<summary><strong>Voir les 13 routes rapides (<code>python3 agent-team/check.py &lt;route&gt;</code>)</strong></summary>
+<summary><strong>Voir les 16 routes rapides (<code>python3 agent-team/check.py &lt;route&gt;</code>)</strong></summary>
 
 <br/>
 
@@ -201,6 +202,9 @@ mon-projet/
 | `reconciliation` | `@fintech` | `wallet-ledger-integrity` |
 | `compliance` | `@compliance` | `spec-consistency-audit` |
 | `analytics` | `@data` | `product-analytics` |
+| `funnel` | `@data` | `funnel-and-activation-audit` |
+| `data-quality` | `@data` | `sql-and-data-quality-audit` |
+| `experiment` | `@data` | `experimentation-and-data-science` |
 | `api` | `@backend` | `nestjs-graphql` |
 | `compose` | `@frontend` | `kotlin-compose-multiplatform` |
 | `design` | `@ux` | `design-system-audit` |
@@ -237,6 +241,10 @@ python3 agent-team/check.py seo
 
 ```text
 @security + @fintech auditez nos flux de paiement, webhooks et l'intégrité du ledger.
+```
+
+```text
+@data lance la route funnel sur nos nouveaux inscrits sans action et identifie la marche de chute P0.
 ```
 
 ```text

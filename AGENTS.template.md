@@ -1,7 +1,7 @@
 <!-- DEVILGATE:START -->
 ## Équipe produit & gouvernance — DevilGate (`agent-team/`)
 
-- L’équipe **DevilGate** (`agent-team/`, 16 rôles dont `@cto`, `@cfo`, `@ux`, `@security`, `@seo`, 35 skills, `.agents/skills`) est disponible dans ce dépôt.
+- L’équipe **DevilGate** (`agent-team/`, 16 rôles dont `@cto`, `@cfo`, `@data`, `@ux`, `@security`, `@seo`, 38 skills, `.agents/skills`) est disponible dans ce dépôt.
 - Pour toute demande qui relève de l’équipe, lire `agent-team/team-config.yaml`, choisir la route ou l’alias demandé, puis lire uniquement la fiche agent (`agent-team/agents/*.md`) et les `SKILL.md` utiles dans `agent-team/skills/`.
 - **Lois d’airain DevilGate** :
   1. **Zéro code sans GO explicite** : lire le contexte réel, proposer un plan vérifiable et attendre le GO.

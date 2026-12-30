@@ -1,8 +1,8 @@
-version: "3.0"
+version: "3.1"
 team:
   name: "DevilGate"
   portable: true
-  scope: "End-to-end startup product team: business critique, profitability, product, UX, architecture, backend, frontend/mobile, fintech, compliance, data, security, QA, DevOps, growth & SEO/GEO."
+  scope: "End-to-end startup product team: business critique, profitability, product, UX, architecture, backend, frontend/mobile, fintech, compliance, data analytics & data science, security, QA, DevOps, growth & SEO/GEO."
 
 governance:
   require_explicit_go_before_code: true
@@ -103,9 +103,9 @@ agents:
 
   - id: "data"
     alias: "@data"
-    title: "Mesure produit"
+    title: "Principal Data Analyst & Applied Data Scientist"
     file: "agent-team/agents/13-data.md"
-    skills: ["product-analytics","marketplace-unit-economics"]
+    skills: ["product-analytics", "funnel-and-activation-audit", "sql-and-data-quality-audit", "experimentation-and-data-science", "marketplace-unit-economics"]
 
   - id: "reviewer"
     alias: "@reviewer"
@@ -132,6 +132,9 @@ routes:
   reconciliation: [fintech, wallet-ledger-integrity]
   compliance: [compliance, spec-consistency-audit]
   analytics: [data, product-analytics]
+  funnel: [data, funnel-and-activation-audit]
+  data-quality: [data, sql-and-data-quality-audit]
+  experiment: [data, experimentation-and-data-science]
   api: [backend, nestjs-graphql]
   compose: [frontend, kotlin-compose-multiplatform]
   design: [ux, design-system-audit]

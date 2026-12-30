@@ -1,8 +1,8 @@
 # 🔥 DevilGate — Startup Tech & Product Agent Team (`agent-team/`)
 
-**DevilGate** est une équipe complète de **16 rôles spécialisés** + **35 skills techniques et business** conçue pour bâtir, critiquer, sécuriser, monétiser, référencer (SEO/GEO) et déployer **n'importe quel produit tech de A à Z**.
+**DevilGate** est une équipe complète de **16 rôles spécialisés** + **38 skills techniques, data et business** conçue pour bâtir, critiquer, analyser, sécuriser, monétiser, référencer (SEO/GEO) et déployer **n'importe quel produit tech de A à Z**.
 
-> Version 3. Installer dans un projet via `./install.sh` (ou copier `agent-team/` et `.agents/` en préservant le lien relatif `.agents/skills`). Reporter dans `AGENTS.md` la procédure de lecture directe de `agent-team/team-config.yaml`. Les alias sont des rôles documentés ; leur disponibilité automatique dépend de l'hôte.
+> Version 3.1. Installer dans un projet via `./install.sh` (ou copier `agent-team/` et `.agents/` en préservant le lien relatif `.agents/skills`). Reporter dans `AGENTS.md` la procédure de lecture directe de `agent-team/team-config.yaml`. Les alias sont des rôles documentés ; leur disponibilité automatique dépend de l'hôte.
 
 ---
 
@@ -23,7 +23,7 @@
 | `@growth` | **Growth & Monetization** | Pricing, paywalls CRO, rétention/anti-churn, boucles virales, lancement GTM | [10-growth.md](./agents/10-growth.md) |
 | `@fintech` | **Fintech & Payments** | Paiements, wallets, rapprochement comptable et intégrité des soldes | [11-fintech.md](./agents/11-fintech.md) |
 | `@compliance` | **Compliance** | Conformité réglementaire, pays et plateformes (stores, paiement, données) | [12-compliance.md](./agents/12-compliance.md) |
-| `@data` | **Data & Product Analytics** | Cohortes, événements serveur, activation, rétention et unit economics | [13-data.md](./agents/13-data.md) |
+| `@data` | **Data Analyst & Scientist** | Funnels, activation/churn, audit SQL/qualité, cohortes, A/B tests et data science appliquée | [13-data.md](./agents/13-data.md) |
 | `@reviewer` | **Independent Reviewer** | Revue indépendante, contre-exemples, diffs critiques et preuves | [14-reviewer.md](./agents/14-reviewer.md) |
 | `@seo` | **SEO, GEO & ASO** | Search Console, SEO technique/international, GEO (`llms.txt`, JSON-LD IA), ASO | [15-seo-geo.md](./agents/15-seo-geo.md) |
 
@@ -31,7 +31,7 @@
 
 Depuis la racine avec Python 3 et PyYAML, lancer `python3 agent-team/check.py` ou ajouter une route de [team-config.yaml](team-config.yaml) pour afficher la fiche et le skill. Les routes associent une tâche à un rôle principal et à une compétence. Lire uniquement les ressources utiles. La délégation dépend des permissions de la session.
 
-Exemples de routage : utiliser `discovery` pour cartographier un nouveau dépôt, `discrepancies` pour les incohérences entre specs et code, `economics` et `margin` pour la viabilité après arbitrage, `reconciliation` pour les soldes/wallets, `analytics` pour les hypothèses produit, `design` après validation produit, et `seo` pour la visibilité Google/Bing/IA. Les règles du dépôt encadrent aussi les skills importés.
+Exemples de routage : utiliser `discovery` pour cartographier un nouveau dépôt, `discrepancies` pour les incohérences entre specs et code, `economics` et `margin` pour la viabilité après arbitrage, `reconciliation` pour les soldes/wallets, `analytics`, `funnel`, `data-quality` et `experiment` pour les enquêtes data/activation/expérimentation, `design` après validation produit, et `seo` pour la visibilité Google/Bing/IA. Les règles du dépôt encadrent aussi les skills importés.
 
 ---
 
@@ -43,11 +43,12 @@ Exemples de routage : utiliser `discovery` pour cartographier un nouveau dépôt
 
 ---
 
-## 🧰 Les 35 Skills embarqués (`agent-team/skills/`)
+## 🧰 Les 38 Skills embarqués (`agent-team/skills/`)
 
-Les compétences v3 couvrent découverte du projet, cohérence des spécifications, NestJS, Compose, rapprochement, marge, compétitions, mesure produit, design, SEO/GEO et contrôle du catalogue, en complément des 24 compétences historiques. Réserver `composition-patterns` à React et `entry-point-analyzer` aux contrats blockchain.
+Les compétences v3.1 couvrent découverte du projet, cohérence des spécifications, NestJS, Compose, rapprochement, marge, compétitions, mesure produit, **enquêtes funnel/activation, audit SQL/qualité et data science/expérimentation**, design, SEO/GEO et contrôle du catalogue, en complément des 24 compétences historiques. Réserver `composition-patterns` à React et `entry-point-analyzer` aux contrats blockchain.
 
 - **Discipline d'ingénierie** (*obra/superpowers*) : `brainstorming`, `writing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`
+- **Data Analytics & Data Science** (*DevilGate Data*) : `product-analytics`, `funnel-and-activation-audit`, `sql-and-data-quality-audit`, `experimentation-and-data-science`
 - **Design & Frontend** (*anthropics/skills* + *vercel-labs/agent-skills* + custom) : `ui-mockup-first`, `frontend-design`, `web-design-guidelines`, `composition-patterns`, `webapp-testing`
 - **Base de données** (*supabase/agent-skills*) : `supabase-postgres-best-practices`
 - **Sécurité & Audit** (*trailofbits/skills*) : `sharp-edges`, `differential-review`, `entry-point-analyzer`, `spec-to-code-compliance`
@@ -60,4 +61,5 @@ Les compétences v3 couvrent découverte du projet, cohérence des spécificatio
 - `« @cfo + @growth auditez la rentabilité et le modèle de monétisation de ce projet sans filtre »`
 - `« @ux + @frontend proposez-moi la maquette étape par étape de l'écran d'accueil avant de coder »`
 - `« @security + @qa faites un audit P0 du backend et des flux de paiement »`
+- `« @data + @ux diagnostiquez pourquoi nos nouveaux inscrits n'activent pas et proposez un plan chiffré »`
 - `« @cto prépare le plan complet de déploiement en prod avec @devops »`

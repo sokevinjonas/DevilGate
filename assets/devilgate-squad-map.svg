@@ -70,7 +70,7 @@
 
   <rect x="56" y="396" width="216" height="54" rx="8" class="pill"/>
   <text x="70" y="418" class="alias">@data</text>
-  <text x="70" y="438" class="role">Cohortes &amp; Mesure Produit</text>
+  <text x="70" y="438" class="role">Data Analyst &amp; Data Scientist</text>
 
   <rect x="56" y="460" width="216" height="54" rx="8" class="pill"/>
   <text x="70" y="482" class="alias">@seo</text>
@@ -141,5 +141,5 @@
 
   <!-- Footer Strip -->
   <rect x="36" y="556" width="1128" height="42" rx="10" class="card"/>
-  <text x="600" y="581" text-anchor="middle" class="footer">PORTABLE · TOOL-AGNOSTIC · 35 SKILLS · 13 ROUTES · VALIDATED BY CHECK.PY</text>
+  <text x="600" y="581" text-anchor="middle" class="footer">PORTABLE · TOOL-AGNOSTIC · 38 SKILLS · 16 ROUTES · VALIDATED BY CHECK.PY</text>
 </svg>

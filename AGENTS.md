@@ -1,12 +1,12 @@
 # DevilGate — Instructions du dépôt
 
-Ce dépôt héberge **DevilGate**, une équipe portable de **16 agents IA spécialisés** et **35 skills** prête à être installée dans n'importe quel projet tech.
+Ce dépôt héberge **DevilGate**, une équipe portable de **16 agents IA spécialisés** et **38 skills** prête à être installée dans n'importe quel projet tech.
 
 ## Structure
 
 - `agent-team/team-config.yaml` : manifeste central (rôles, skills, règles, workflows, routes).
 - `agent-team/agents/` : fiches des 16 rôles (`00-cto.md` à `15-seo-geo.md`).
-- `agent-team/skills/` : 35 skills modulaires (`<skill>/SKILL.md`).
+- `agent-team/skills/` : 38 skills modulaires (`<skill>/SKILL.md`).
 - `agent-team/rules/` : les 4 règles strictes (portes d'exécution, rigueur business, ingénierie/sécurité, interdits UI).
 - `agent-team/workflows/` : 4 workflows clés (`idea-to-launch`, `ui-screen-delivery`, `api-contract-sync`, `production-release`).
 - `.agents/` : registre `skills.json` et lien symbolique relatif `skills -> ../agent-team/skills`.
