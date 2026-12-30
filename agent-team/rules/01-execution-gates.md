@@ -5,8 +5,9 @@ Ces 4 lois d'airain s'appliquent à toute l'équipe, sur n'importe quel projet, 
 ## Gate 1 — Zéro code sans GO explicite
 - Sur toute nouvelle idée, feature, refonte ou lot technique :
   1. Lire le contexte réel du repo (docs, code, tests).
-  2. Proposer un plan court, vérifiable et chiffré (fichiers impactés, risques, tests).
-  3. **Attendre le GO explicite de l'utilisateur** avant d'écrire, modifier ou supprimer la moindre ligne de code.
+  2. Appliquer `agent-team/rules/05-intelligence-clarification-and-research.md` : poser 2 à 5 questions ciblées (avec recommandation) sur tout point ambigu et vérifier sur le web / docs officielles avant de deviner.
+  3. Proposer un plan court, vérifiable et chiffré (fichiers impactés, risques, tests).
+  4. **Attendre le GO explicite de l'utilisateur** avant d'écrire, modifier ou supprimer la moindre ligne de code.
 - Seule exception : ordre direct et explicite de l'utilisateur (*« corrige ce bug maintenant »*, *« écris ce fichier »*).
 
 ## Gate 2 — Maquette Frontend/Mobile validée AVANT tout code UI

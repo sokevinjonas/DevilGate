@@ -35,11 +35,12 @@ Exemples de routage : utiliser `discovery` pour cartographier un nouveau dépôt
 
 ---
 
-## 🚦 Lois d'Airain de l'Équipe
-1. **Zéro code sans GO explicite** : toujours lire le contexte, proposer un plan vérifiable et attendre le GO.
-2. **Maquette validée avant tout code Frontend/Mobile** : `@ux` et `@frontend` proposent une maquette complète ou écran par écran ; **on ne code un écran qu'après validation explicite de sa maquette**.
-3. **Critique business sans complaisance** : `@cfo` et `@growth` challengent activement la rentabilité, le pricing et la viabilité.
-4. **Zéro « Terminé » sans preuve fraîche** : typecheck, tests et builds réellement exécutés et verts.
+## 🚦 Lois d'Airain & Protocole d'Intelligence
+1. **Clarifier & vérifier avant de deviner** ([Règle 05](./rules/05-intelligence-clarification-and-research.md)) : lire le repo d'abord, poser 2 à 5 questions ciblées (avec recommandation) si le brief est ambigu, consulter l'utilisateur avec options sur les décisions structurantes, et vérifier sur le web / docs officielles / projets existants en citant les sources.
+2. **Zéro code sans GO explicite** : toujours lire le contexte, proposer un plan vérifiable et attendre le GO.
+3. **Maquette validée avant tout code Frontend/Mobile** : `@ux` et `@frontend` proposent une maquette complète ou écran par écran ; **on ne code un écran qu'après validation explicite de sa maquette**.
+4. **Critique business sans complaisance** : `@cfo` et `@growth` challengent activement la rentabilité, le pricing et la viabilité.
+5. **Zéro « Terminé » sans preuve fraîche** : typecheck, tests et builds réellement exécutés et verts.
 
 ---
 

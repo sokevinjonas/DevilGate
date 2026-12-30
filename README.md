@@ -40,6 +40,7 @@ La plupart des assistants IA codent trop vite, sans challenger la rentabilité, 
 **DevilGate** embarque dans n'importe quel dépôt une véritable équipe produit, data & ingénierie (**16 rôles**, **38 skills**, **4 workflows**, un validateur `check.py`) régie par une discipline non négociable : **rien ne passe en code ni en production sans franchir ses portes de contrôle**.
 
 - **Tool-agnostic & 100 % portable** — Fonctionne par lecture directe (`AGENTS.md`, `team-config.yaml`, `.agents/skills`) sur n'importe quel projet Web, Mobile, SaaS, Fintech ou API.
+- **Agents proactifs, pas devins** — Chaque agent lit le repo d'abord, **pose 2 à 5 questions ciblées avec recommandation** si le besoin est flou, **consulte sur les choix structurants** et **vérifie sur le web / docs officielles** avant d'affirmer ([Règle 05](./agent-team/rules/05-intelligence-clarification-and-research.md)).
 - **Red-Team sans complaisance** — `@cfo`, `@growth` et `@reviewer` démontent les angles morts business, marges, sécurité et specs avant qu'ils ne coûtent cher.
 - **Maquette-First obligatoire** — Aucune ligne de code Frontend/Mobile n'est écrite avant validation explicite de la maquette par l'utilisateur.
 - **Catalogue vérifié par code** — `python3 agent-team/check.py` contrôle les fiches agents, les liens Markdown, le registre `.agents/skills.json` et toutes les routes.
@@ -60,6 +61,7 @@ La plupart des assistants IA codent trop vite, sans challenger la rentabilité, 
 | **Gate 02 — Maquette-First** | `@ux` + `@frontend` proposent une maquette concrète (complète ou écran par écran) ; **zéro code UI avant validation explicite**. | [01-execution-gates.md](./agent-team/rules/01-execution-gates.md) · [04-ui-strict-prohibitions.md](./agent-team/rules/04-ui-strict-prohibitions.md) |
 | **Gate 03 — GO Explicite** | Lire le contexte réel, présenter un plan vérifiable (fichiers, risques, tests) et **attendre un GO explicite** avant la moindre ligne de code. | [01-execution-gates.md](./agent-team/rules/01-execution-gates.md) |
 | **Gate 04 — Preuve Fraîche** | Zéro « Terminé » sans exécution fraîche et verte des vérifications (typecheck, lint, tests, build, sécurité). | [03-engineering-and-security-bar.md](./agent-team/rules/03-engineering-and-security-bar.md) |
+| **Protocole Intelligence** | Lire le repo d'abord, poser des questions ciblées (avec recommandation), arbitrer/consulter avec options et vérifier sur le web / docs officielles en citant les sources. | [05-intelligence-clarification-and-research.md](./agent-team/rules/05-intelligence-clarification-and-research.md) |
 
 ---
 
@@ -150,7 +152,7 @@ mon-projet/
     ├── team-config.yaml      # Manifeste central (rôles, skills, routes)
     ├── check.py              # Validateur d'intégrité du catalogue
     ├── agents/               # 16 fiches rôles
-    ├── rules/                # 4 lois d'airain
+    ├── rules/                # 5 règles strictes (4 lois d'airain + protocole d'intelligence)
     ├── workflows/            # 4 workflows bout-en-bout
     └── skills/               # 38 skills spécialisés
 ```
