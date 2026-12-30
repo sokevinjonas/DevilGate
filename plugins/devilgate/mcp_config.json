@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "devilgate-control": {
+      "command": "/usr/bin/python3",
+      "args": [
+        "${PLUGIN_ROOT}/bin/devilgate-mcp.py",
+        "--data-dir",
+        "${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

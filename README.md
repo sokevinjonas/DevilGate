@@ -9,7 +9,7 @@
 
 <p>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-E11D48?style=flat-square&labelColor=0B0F17" alt="License MIT" /></a>
-  <img src="https://img.shields.io/badge/Version-3.1-F8FAFC?style=flat-square&labelColor=0B0F17" alt="Version 3.1" />
+  <img src="https://img.shields.io/badge/Version-4.0-F8FAFC?style=flat-square&labelColor=0B0F17" alt="Version 4.0" />
   <img src="https://img.shields.io/badge/Agents-16_Rôles-E11D48?style=flat-square&labelColor=0B0F17" alt="16 Roles" />
   <img src="https://img.shields.io/badge/Skills-38_Modules-1E293B?style=flat-square&labelColor=0B0F17" alt="38 Skills" />
   <img src="https://img.shields.io/badge/Routes-16_Parcours-1E293B?style=flat-square&labelColor=0B0F17" alt="16 Routes" />
@@ -152,9 +152,20 @@ mon-projet/
     ├── team-config.yaml      # Manifeste central (rôles, skills, routes)
     ├── check.py              # Validateur d'intégrité du catalogue
     ├── agents/               # 16 fiches rôles
-    ├── rules/                # 5 règles strictes (4 lois d'airain + protocole d'intelligence)
+    ├── rules/                # 6 règles strictes (4 lois d'airain + intelligence + orchestration agentique)
     ├── workflows/            # 4 workflows bout-en-bout
     └── skills/               # 38 skills spécialisés
+```
+
+### Option 3 — Plugin Natif Antigravity (`agy`) + Control Panel MCP *(Mode IA Agentique v4.0)*
+
+DevilGate inclut un bundle plugin natif ([plugins/devilgate/](./plugins/devilgate/)) avec **16 vrais subagents exécutables** (`devilgate-cto` … `devilgate-seo`), les **38 skills**, les **6 règles** et un **serveur MCP `devilgate-control`** fournissant un **Control Panel interactif** directement dans le panneau latéral et la barre latérale d'Antigravity :
+
+```bash
+# Construire le Control Panel, synchroniser le plugin et l'installer dans ~/.gemini/config/plugins/devilgate
+cd mcp-server/ui && npm install && npm run build && cd ../..
+python3 scripts/sync_plugin.py --install-local
+agy plugin validate plugins/devilgate --strict
 ```
 
 ---

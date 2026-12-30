@@ -1,4 +1,4 @@
-version: "3.1"
+version: "4.0"
 team:
   name: "DevilGate"
   portable: true
@@ -10,6 +10,7 @@ governance:
   require_fresh_verification_before_completion: true
   allow_brutal_business_and_monetization_critique: true
   require_clarification_and_research_before_guessing: true
+  enable_agentic_mcp_orchestration: true
 
 rules:
   - "agent-team/rules/01-execution-gates.md"
@@ -17,6 +18,7 @@ rules:
   - "agent-team/rules/03-engineering-and-security-bar.md"
   - "agent-team/rules/04-ui-strict-prohibitions.md"
   - "agent-team/rules/05-intelligence-clarification-and-research.md"
+  - "agent-team/rules/06-agentic-orchestration.md"
 
 workflows:
   idea_to_launch: "agent-team/workflows/idea-to-launch.md"
