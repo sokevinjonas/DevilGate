@@ -4,50 +4,64 @@
 
 # DevilGate
 
-**L'équipe d'agents IA open-source construite autour de 4 Portes d'Airain.**<br/>
-*Concevoir, challenger, sécuriser, monétiser, référencer et déployer n'importe quel produit tech de A à Z.*
+**Système d'IA Agentique open-source — 16 subagents natifs, serveur MCP, Control Panel live et 4 Portes d'Airain.**<br/>
+*Orchestrer, challenger, analyser, maquetter, sécuriser, référencer et livrer n'importe quel produit tech de A à Z.*
 
 <p>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-E11D48?style=flat-square&labelColor=0B0F17" alt="License MIT" /></a>
-  <img src="https://img.shields.io/badge/Version-4.0-F8FAFC?style=flat-square&labelColor=0B0F17" alt="Version 4.0" />
-  <img src="https://img.shields.io/badge/Agents-16_Rôles-E11D48?style=flat-square&labelColor=0B0F17" alt="16 Roles" />
+  <img src="https://img.shields.io/badge/Version-4.0_Agentic-F8FAFC?style=flat-square&labelColor=0B0F17" alt="Version 4.0 Agentic" />
+  <img src="https://img.shields.io/badge/Subagents-16_Natifs-E11D48?style=flat-square&labelColor=0B0F17" alt="16 Native Subagents" />
+  <img src="https://img.shields.io/badge/MCP-Control_Panel-10B981?style=flat-square&labelColor=0B0F17" alt="MCP Control Panel" />
   <img src="https://img.shields.io/badge/Skills-38_Modules-1E293B?style=flat-square&labelColor=0B0F17" alt="38 Skills" />
   <img src="https://img.shields.io/badge/Routes-16_Parcours-1E293B?style=flat-square&labelColor=0B0F17" alt="16 Routes" />
-  <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-10B981?style=flat-square&labelColor=0B0F17" alt="PRs Welcome" /></a>
 </p>
 
 <p>
-  <a href="#-installation-en-10-secondes">Installation</a> &nbsp;·&nbsp;
-  <a href="#-les-4-portes-dairain">Les 4 Portes d'Airain</a> &nbsp;·&nbsp;
-  <a href="#-architecture--les-16-rôles">L'Équipe (16 rôles)</a> &nbsp;·&nbsp;
+  <a href="#-control-panel-mcp--orchestration-agentique">Control Panel MCP</a> &nbsp;·&nbsp;
+  <a href="#-les-4-portes-dairain--protocole-agentique">Portes d'Airain</a> &nbsp;·&nbsp;
+  <a href="#-architecture--les-16-subagents">Les 16 Subagents</a> &nbsp;·&nbsp;
+  <a href="#-installation">Installation</a> &nbsp;·&nbsp;
   <a href="#-skills-workflows--routes">Skills &amp; Routes</a> &nbsp;·&nbsp;
-  <a href="#-exemples-dinvocation">Exemples</a> &nbsp;·&nbsp;
-  <a href="./CONTRIBUTING.md">Contribuer</a>
+  <a href="#-exemples-dinvocation">Exemples</a>
 </p>
 
 <br/>
 
-<img src="./assets/devilgate-banner.jpg" alt="DevilGate — Open-Source AI Agent Team Banner" width="100%" />
+<img src="./assets/devilgate-banner.jpg" alt="DevilGate — Open-Source Agentic AI System Banner" width="100%" />
 
 </div>
 
 ---
 
-## Pourquoi DevilGate ?
+## Pourquoi DevilGate est une vraie IA Agentique ?
 
-La plupart des assistants IA codent trop vite, sans challenger la rentabilité, sans valider l'interface et sans prouver que tout passe réellement au build.
+Un simple assistant IA répond à un prompt et code trop vite — sans challenger la rentabilité, sans poser de questions, sans maquette, sans mémoire d'équipe et sans prouver que tout compile.
 
-**DevilGate** embarque dans n'importe quel dépôt une véritable équipe produit, data & ingénierie (**16 rôles**, **38 skills**, **4 workflows**, un validateur `check.py`) régie par une discipline non négociable : **rien ne passe en code ni en production sans franchir ses portes de contrôle**.
+**DevilGate v4.0** fonctionne comme un **système d'IA Agentique orchestré** (**16 subagents natifs**, **38 skills**, **6 règles strictes**, **4 workflows**, un **serveur MCP `devilgate-control`** à sorties structurées JSON et un **Control Panel interactif** intégré dans Antigravity) :
 
-- **Tool-agnostic & 100 % portable** — Fonctionne par lecture directe (`AGENTS.md`, `team-config.yaml`, `.agents/skills`) sur n'importe quel projet Web, Mobile, SaaS, Fintech ou API.
-- **Agents proactifs, pas devins** — Chaque agent lit le repo d'abord, **pose 2 à 5 questions ciblées avec recommandation** si le besoin est flou, **consulte sur les choix structurants** et **vérifie sur le web / docs officielles** avant d'affirmer ([Règle 05](./agent-team/rules/05-intelligence-clarification-and-research.md)).
-- **Red-Team sans complaisance** — `@cfo`, `@growth` et `@reviewer` démontent les angles morts business, marges, sécurité et specs avant qu'ils ne coûtent cher.
-- **Maquette-First obligatoire** — Aucune ligne de code Frontend/Mobile n'est écrite avant validation explicite de la maquette par l'utilisateur.
-- **Catalogue vérifié par code** — `python3 agent-team/check.py` contrôle les fiches agents, les liens Markdown, le registre `.agents/skills.json` et toutes les routes.
+- **Orchestration multi-agents réelle** — Délégation et exécution en parallèle de **16 vrais subagents** aux outils cloisonnés (lecture seule + recherche web pour `@data`, `@cfo`, `@security`, `@reviewer` ; outils d'édition pour les bâtisseurs).
+- **Serveur MCP & mémoire persistante** — Chaque mission, statut d'agent, décision **GO**, passage de relais (*handoff*) et preuve de test est persisté atomiquement en JSON (`devilgate_mcp.py`, zéro dépendance externe).
+- **Agents proactifs, pas devins** — Chaque agent lit le repo d'abord, **pose 2 à 5 questions ciblées avec recommandation**, **consulte avec options sur les choix structurants** et **vérifie sur le web / docs officielles** avant d'affirmer ([Règle 05](./agent-team/rules/05-intelligence-clarification-and-research.md)).
+- **Boucle d'auto-correction bornée** — En cas d'échec QA/Sécurité, les agents se renvoient un *handoff* ciblé (max 2 tentatives) avant escalade humaine ([Règle 06](./agent-team/rules/06-agentic-orchestration.md)).
+- **Double mode** — Plugin natif **Antigravity (`agy`)** avec Control Panel live **et** installation portable multi-IDE (`install.sh` + `check.py`).
 
 ---
 
-## 🚦 Les 4 Portes d'Airain
+## 🖥️ Control Panel MCP & Orchestration Agentique
+
+Le serveur MCP `devilgate-control` expose des outils structurés (`devilgate_start_mission`, `devilgate_update_agent`, `devilgate_update_gate`, `devilgate_record_handoff`, `devilgate_log_proof`, `devilgate_open_panel`) et une **MCP App** embarquée qui s'ouvre dans le **panneau latéral**, la **barre latérale gauche** ou **inline** dans le chat Antigravity :
+
+<div align="center">
+  <img src="./assets/devilgate-control-panel.png" alt="DevilGate Live MCP Control Panel" width="100%" />
+</div>
+
+- Suivi en direct des **4 Portes d'Airain** avec validation **GO / Ajuster** directement depuis le panneau.
+- Grille filtrable des **16 subagents** (`Enquête`, `En cours`, `Attente GO`, `Revue`, `Bloqué`, `Terminé`, `Prêt`).
+- Onglets **Handoffs structurés** (*Faits vérifiés / Hypothèses / Actions suivantes*), **Preuves Gate 4**, **Décisions** et invocation directe d'un agent dans le chat.
+
+---
+
+## 🚦 Les 4 Portes d'Airain & Protocole Agentique
 
 <div align="center">
   <img src="./assets/devilgate-pipeline.jpg" alt="DevilGate Execution Pipeline — 4 Iron Gates" width="100%" />
@@ -55,17 +69,18 @@ La plupart des assistants IA codent trop vite, sans challenger la rentabilité, 
 
 <br/>
 
-| Porte | Règle non négociable | Référence |
+| Règle / Porte | Exigence non négociable | Référence |
 | :--- | :--- | :--- |
 | **Gate 01 — Red-Team Business** | `@cfo`, `@growth` et `@pm` challengent rentabilité, CAC/LTV, coûts cachés et scénario pessimiste avant d'investir en dev. | [02-business-and-monetization-rigor.md](./agent-team/rules/02-business-and-monetization-rigor.md) |
 | **Gate 02 — Maquette-First** | `@ux` + `@frontend` proposent une maquette concrète (complète ou écran par écran) ; **zéro code UI avant validation explicite**. | [01-execution-gates.md](./agent-team/rules/01-execution-gates.md) · [04-ui-strict-prohibitions.md](./agent-team/rules/04-ui-strict-prohibitions.md) |
 | **Gate 03 — GO Explicite** | Lire le contexte réel, présenter un plan vérifiable (fichiers, risques, tests) et **attendre un GO explicite** avant la moindre ligne de code. | [01-execution-gates.md](./agent-team/rules/01-execution-gates.md) |
 | **Gate 04 — Preuve Fraîche** | Zéro « Terminé » sans exécution fraîche et verte des vérifications (typecheck, lint, tests, build, sécurité). | [03-engineering-and-security-bar.md](./agent-team/rules/03-engineering-and-security-bar.md) |
-| **Protocole Intelligence** | Lire le repo d'abord, poser des questions ciblées (avec recommandation), arbitrer/consulter avec options et vérifier sur le web / docs officielles en citant les sources. | [05-intelligence-clarification-and-research.md](./agent-team/rules/05-intelligence-clarification-and-research.md) |
+| **Règle 05 — Intelligence & Web** | Lire le repo d'abord, poser 2 à 5 questions ciblées (avec recommandation), consulter avec options et vérifier sur le web / docs officielles en citant les sources. | [05-intelligence-clarification-and-research.md](./agent-team/rules/05-intelligence-clarification-and-research.md) |
+| **Règle 06 — IA Agentique MCP** | Déléguer aux subagents natifs (en parallèle si indépendants), tracer statuts, handoffs et preuves dans le Control Panel, et borner l'auto-correction à 2 boucles. | [06-agentic-orchestration.md](./agent-team/rules/06-agentic-orchestration.md) |
 
 ---
 
-## 🧠 Architecture & Les 16 Rôles
+## 🧠 Architecture & Les 16 Subagents
 
 <div align="center">
   <img src="./assets/devilgate-squad-map.svg" alt="DevilGate Squad Architecture — 16 Specialized Roles" width="100%" />
@@ -75,45 +90,57 @@ La plupart des assistants IA codent trop vite, sans challenger la rentabilité, 
 
 ### Orchestration & Stratégie Business
 
-| Alias | Rôle | Spécialité | Fiche |
+| Alias | Subagent natif (`agy`) | Spécialité | Fiche |
 | :--- | :--- | :--- | :--- |
-| `@cto` | **CTO & Lead Orchestrator** | Cadrage, découpage, arbitrages tech et gouvernance des portes GO | [00-cto.md](./agent-team/agents/00-cto.md) |
-| `@cfo` | **Strategist & CFO** | Red-team rentabilité, unit economics (CAC/LTV), marges, Go/Pivot/Kill | [01-cfo-strategist.md](./agent-team/agents/01-cfo-strategist.md) |
-| `@growth` | **Growth & Monetization** | Pricing, paywalls CRO, rétention/anti-churn, boucles virales, GTM | [10-growth.md](./agent-team/agents/10-growth.md) |
-| `@data` | **Data Analyst & Scientist** | Funnels, activation/churn, audit SQL/qualité, cohortes, A/B tests & data science | [13-data.md](./agent-team/agents/13-data.md) |
-| `@seo` | **SEO, GEO & ASO** | Search Console, Bing AI Performance, SEO technique, `llms.txt`, JSON-LD, ASO | [15-seo-geo.md](./agent-team/agents/15-seo-geo.md) |
+| `@cto` | `devilgate-cto` | Cadrage, découpage, délégation subagents et gouvernance des portes GO | [00-cto.md](./agent-team/agents/00-cto.md) |
+| `@cfo` | `devilgate-cfo` | Red-team rentabilité, unit economics (CAC/LTV), marges, Go/Pivot/Kill | [01-cfo-strategist.md](./agent-team/agents/01-cfo-strategist.md) |
+| `@growth` | `devilgate-growth` | Pricing, paywalls CRO, rétention/anti-churn, boucles virales, GTM | [10-growth.md](./agent-team/agents/10-growth.md) |
+| `@data` | `devilgate-data` | Funnels, activation/churn, audit SQL/ROCCC, cycle de vie des données, A/B tests & data science | [13-data.md](./agent-team/agents/13-data.md) |
+| `@seo` | `devilgate-seo` | Search Console, Bing AI Performance, SEO technique, `llms.txt`, JSON-LD, ASO | [15-seo-geo.md](./agent-team/agents/15-seo-geo.md) |
 
 ### Produit, Design & Interfaces
 
-| Alias | Rôle | Spécialité | Fiche |
+| Alias | Subagent natif (`agy`) | Spécialité | Fiche |
 | :--- | :--- | :--- | :--- |
-| `@pm` | **Head of Product** | Vision → MVP → Roadmap, User Stories, cohérence specs-code | [02-pm.md](./agent-team/agents/02-pm.md) |
-| `@ux` | **Product Designer** | Design systems distinctifs, **maquettes avant code**, onboarding, UX | [04-ux-designer.md](./agent-team/agents/04-ux-designer.md) |
-| `@frontend` | **Frontend & Mobile** | Web & Mobile (React, Compose Multiplatform…), maquette-first, perf | [06-frontend-mobile.md](./agent-team/agents/06-frontend-mobile.md) |
+| `@pm` | `devilgate-pm` | Vision → MVP → Roadmap, User Stories, cohérence specs-code | [02-pm.md](./agent-team/agents/02-pm.md) |
+| `@ux` | `devilgate-ux` | Design systems distinctifs, **maquettes avant code**, onboarding, UX | [04-ux-designer.md](./agent-team/agents/04-ux-designer.md) |
+| `@frontend` | `devilgate-frontend` | Web & Mobile (React, Compose Multiplatform…), maquette-first, perf | [06-frontend-mobile.md](./agent-team/agents/06-frontend-mobile.md) |
 
 ### Ingénierie, Fintech & Conformité
 
-| Alias | Rôle | Spécialité | Fiche |
+| Alias | Subagent natif (`agy`) | Spécialité | Fiche |
 | :--- | :--- | :--- | :--- |
-| `@architect` | **System Architect** | Architecture globale, DB, contrats API, ADR, scalabilité & FinOps | [03-architect.md](./agent-team/agents/03-architect.md) |
-| `@backend` | **Backend & Data** | APIs, SQL/NoSQL, transactions atomiques, paiements/webhooks, workers | [05-backend.md](./agent-team/agents/05-backend.md) |
-| `@fintech` | **Fintech & Payments** | Paiements, wallets, rapprochement comptable et intégrité des soldes | [11-fintech.md](./agent-team/agents/11-fintech.md) |
-| `@compliance` | **Compliance** | Conformité réglementaire, pays et plateformes (stores, paiements, données) | [12-compliance.md](./agent-team/agents/12-compliance.md) |
+| `@architect` | `devilgate-architect` | Architecture globale, DB, contrats API, ADR, scalabilité & FinOps | [03-architect.md](./agent-team/agents/03-architect.md) |
+| `@backend` | `devilgate-backend` | APIs, SQL/NoSQL, transactions atomiques, paiements/webhooks, workers | [05-backend.md](./agent-team/agents/05-backend.md) |
+| `@fintech` | `devilgate-fintech` | Paiements, wallets, rapprochement comptable et intégrité des soldes | [11-fintech.md](./agent-team/agents/11-fintech.md) |
+| `@compliance` | `devilgate-compliance` | Conformité réglementaire, pays et plateformes (stores, paiements, données) | [12-compliance.md](./agent-team/agents/12-compliance.md) |
 
 ### Sécurité, Qualité & Production
 
-| Alias | Rôle | Spécialité | Fiche |
+| Alias | Subagent natif (`agy`) | Spécialité | Fiche |
 | :--- | :--- | :--- | :--- |
-| `@security` | **AppSec & Fraud** | Audit OWASP, RBAC, failles paiement/logique métier, diffs critiques | [07-security.md](./agent-team/agents/07-security.md) |
-| `@qa` | **QA & Reliability** | TDD strict, debugging root-cause, tests E2E, vérification par preuves | [08-qa-reliability.md](./agent-team/agents/08-qa-reliability.md) |
-| `@reviewer` | **Independent Reviewer** | Revue indépendante, contre-exemples, audit différentiel et preuves | [14-reviewer.md](./agent-team/agents/14-reviewer.md) |
-| `@devops` | **DevOps / SRE** | Docker, CI/CD, migrations zero-downtime, observabilité, FinOps cloud | [09-devops-sre.md](./agent-team/agents/09-devops-sre.md) |
+| `@security` | `devilgate-security` | Audit OWASP, RBAC, failles paiement/logique métier, diffs critiques | [07-security.md](./agent-team/agents/07-security.md) |
+| `@qa` | `devilgate-qa` | TDD strict, debugging root-cause, tests E2E, vérification par preuves | [08-qa-reliability.md](./agent-team/agents/08-qa-reliability.md) |
+| `@reviewer` | `devilgate-reviewer` | Revue indépendante, contre-exemples, audit différentiel et preuves | [14-reviewer.md](./agent-team/agents/14-reviewer.md) |
+| `@devops` | `devilgate-devops` | Docker, CI/CD, migrations zero-downtime, observabilité, FinOps cloud | [09-devops-sre.md](./agent-team/agents/09-devops-sre.md) |
 
 ---
 
-## ⚡ Installation en 10 secondes
+## ⚡ Installation
 
-### Option 1 — En une ligne depuis GitHub *(recommandé)*
+### Mode 1 — Plugin Natif Antigravity (`agy`) + Control Panel MCP *(Recommandé — IA Agentique complète)*
+
+Installe globalement les **16 subagents**, les **38 skills**, les **6 règles** et le **Control Panel MCP** dans `~/.gemini/config/plugins/devilgate` (disponible dans tous tes projets via ton abonnement Antigravity / Gemini Pro, **0 € d'API supplémentaire**) :
+
+```bash
+git clone https://github.com/sokevinjonas/DevilGate.git
+cd DevilGate
+cd mcp-server/ui && npm install && npm run build && cd ../..
+python3 scripts/sync_plugin.py --install-local
+agy plugin validate plugins/devilgate --strict
+```
+
+### Mode 2 — Installation portable dans un dépôt (tous IDE / agents)
 
 Depuis la racine de n'importe quel projet :
 
@@ -121,51 +148,22 @@ Depuis la racine de n'importe quel projet :
 curl -fsSL https://raw.githubusercontent.com/sokevinjonas/DevilGate/main/install.sh | bash
 ```
 
-Ou en précisant un dossier cible :
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/sokevinjonas/DevilGate/main/install.sh | bash -s -- /chemin/vers/mon-projet
-```
-
-### Option 2 — Depuis un clone local
-
-```bash
-git clone https://github.com/sokevinjonas/DevilGate.git
-./DevilGate/install.sh /chemin/vers/mon-projet
-```
-
-### Mettre à jour DevilGate dans un projet existant
+Mettre à jour un projet existant :
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/sokevinjonas/DevilGate/main/install.sh | bash -s -- . --force
 ```
 
-### Ce que l'installateur ajoute dans ton projet
+### Architecture du dépôt
 
 ```text
-mon-projet/
-├── AGENTS.md                 # Bloc DevilGate ajouté ou mis à jour sans écraser tes notes
-├── .agents/
-│   ├── skills -> ../agent-team/skills
-│   └── skills.json           # Registre local fusionné proprement
-└── agent-team/
-    ├── team-config.yaml      # Manifeste central (rôles, skills, routes)
-    ├── check.py              # Validateur d'intégrité du catalogue
-    ├── agents/               # 16 fiches rôles
-    ├── rules/                # 6 règles strictes (4 lois d'airain + intelligence + orchestration agentique)
-    ├── workflows/            # 4 workflows bout-en-bout
-    └── skills/               # 38 skills spécialisés
-```
-
-### Option 3 — Plugin Natif Antigravity (`agy`) + Control Panel MCP *(Mode IA Agentique v4.0)*
-
-DevilGate inclut un bundle plugin natif ([plugins/devilgate/](./plugins/devilgate/)) avec **16 vrais subagents exécutables** (`devilgate-cto` … `devilgate-seo`), les **38 skills**, les **6 règles** et un **serveur MCP `devilgate-control`** fournissant un **Control Panel interactif** directement dans le panneau latéral et la barre latérale d'Antigravity :
-
-```bash
-# Construire le Control Panel, synchroniser le plugin et l'installer dans ~/.gemini/config/plugins/devilgate
-cd mcp-server/ui && npm install && npm run build && cd ../..
-python3 scripts/sync_plugin.py --install-local
-agy plugin validate plugins/devilgate --strict
+DevilGate/
+├── agent-team/               # Source de vérité unique (16 agents, 38 skills, 6 règles, 4 workflows, check.py)
+├── mcp-server/               # Serveur MCP Python (devilgate_mcp.py) + Control Panel MCP App (ui/)
+├── plugins/devilgate/        # Bundle plugin natif Antigravity généré (validé par agy plugin validate --strict)
+├── scripts/sync_plugin.py    # Synchronise agent-team/ + mcp-server/ vers plugins/devilgate/ et ~/.gemini/config/plugins/
+├── install.sh                # Installateur portable multi-IDE
+└── assets/                   # Logo, bannière, pipeline, carte SVG et capture du Control Panel
 ```
 
 ---
@@ -226,14 +224,17 @@ agy plugin validate plugins/devilgate --strict
 
 </details>
 
-### Vérification locale
+### Vérifications locales
 
 ```bash
-# Valider l'intégrité complète du catalogue (Python 3 + PyYAML)
+# 1. Valider l'intégrité du catalogue (rôles, skills, liens, routes)
 python3 agent-team/check.py
 
-# Résoudre la fiche et le skill d'une route précise
-python3 agent-team/check.py seo
+# 2. Tester le serveur MCP et la persistance des missions
+python3 -m unittest discover -s mcp-server -p 'test_*.py' -v
+
+# 3. Valider le plugin Antigravity en mode strict
+agy plugin validate plugins/devilgate --strict
 ```
 
 ---
@@ -241,38 +242,31 @@ python3 agent-team/check.py seo
 ## 💬 Exemples d'invocation
 
 ```text
-@cto lance la route discovery sur ce dépôt et propose un plan vérifiable avant tout code.
+Ouvre le DevilGate Control Panel et lance une mission avec devilgate-data pour diagnostiquer pourquoi nos nouveaux inscrits n'activent pas.
 ```
 
 ```text
-@cfo + @growth auditez la rentabilité, les coûts cachés et le pricing de ce projet sans filtre.
+Lance une mission DevilGate avec devilgate-cto : cartographie le projet, pose-moi tes questions de clarification et propose un plan vérifiable avant tout code.
 ```
 
 ```text
-@ux + @frontend proposez la maquette complète de l'écran d'accueil avant d'écrire la moindre ligne de code.
+Lance un Red-Team sans filtre avec devilgate-cfo et devilgate-growth sur la rentabilité et le pricing.
 ```
 
 ```text
-@security + @fintech auditez nos flux de paiement, webhooks et l'intégrité du ledger.
+Avec devilgate-ux et devilgate-frontend, propose la maquette complète de l'écran d'accueil avant la moindre ligne de code.
 ```
 
 ```text
-@data lance la route funnel sur nos nouveaux inscrits sans action et identifie la marche de chute P0.
-```
-
-```text
-@seo audite le SEO technique, llms.txt, robots.txt et nos données structurées JSON-LD.
-```
-
-```text
-@cto + @qa + @devops déroulez la checklist production-release avant la mise en ligne.
+# Ou directement en CLI avec agy :
+agy --agent devilgate-data "Fais un audit funnel et qualité de données lecture seule sur nos inscriptions"
 ```
 
 ---
 
 ## 🤝 Contribuer & Licence
 
-- Les contributions (nouveaux agents, skills portables, workflows, améliorations de `install.sh` ou `check.py`) sont les bienvenues : consulter [CONTRIBUTING.md](./CONTRIBUTING.md).
+- Les contributions (nouveaux agents, skills portables, outils MCP, améliorations du Control Panel) sont les bienvenues : consulter [CONTRIBUTING.md](./CONTRIBUTING.md).
 - Distribué sous licence **MIT** — voir [LICENSE](./LICENSE).
 
 <br/>
@@ -280,5 +274,5 @@ python3 agent-team/check.py seo
 <div align="center">
   <img src="./assets/devilgate-logo.png" alt="DevilGate" width="44" height="44" />
   <br/>
-  <sub><strong>DevilGate</strong> — Construit par <a href="https://github.com/sokevinjonas">@sokevinjonas</a> · Zéro code sans GO. Zéro « Terminé » sans preuve.</sub>
+  <sub><strong>DevilGate</strong> — Construit par <a href="https://github.com/sokevinjonas">@sokevinjonas</a> · IA Agentique · Zéro code sans GO · Zéro « Terminé » sans preuve.</sub>
 </div>

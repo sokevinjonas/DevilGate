@@ -1,6 +1,6 @@
 # DevilGate — Instructions du dépôt
 
-Ce dépôt héberge **DevilGate**, une équipe portable de **16 agents IA spécialisés** et **38 skills** prête à être installée dans n'importe quel projet tech.
+Ce dépôt héberge **DevilGate**, un système d'**IA Agentique** portable et natif Antigravity (**16 vrais agents/subagents**, **38 skills**, **6 règles**, **serveur MCP `devilgate-control`** et **Control Panel interactif**) prêt à être utilisé sur n'importe quel projet tech.
 
 ## Structure
 

@@ -1,8 +1,8 @@
-# 🔥 DevilGate — Startup Tech & Product Agent Team (`agent-team/`)
+# 🔥 DevilGate — Système d'IA Agentique Produit & Tech (`agent-team/`)
 
-**DevilGate** est une équipe complète de **16 rôles spécialisés** + **38 skills techniques, data et business** conçue pour bâtir, critiquer, analyser, sécuriser, monétiser, référencer (SEO/GEO) et déployer **n'importe quel produit tech de A à Z**.
+**DevilGate** est un système complet d'**IA Agentique** composé de **16 rôles/subagents spécialisés**, **38 skills**, **6 règles strictes** et un **serveur MCP + Control Panel interactif** conçu pour bâtir, critiquer, analyser, sécuriser, monétiser, référencer (SEO/GEO) et déployer **n'importe quel produit tech de A à Z**.
 
-> Version 3.1. Installer dans un projet via `./install.sh` (ou copier `agent-team/` et `.agents/` en préservant le lien relatif `.agents/skills`). Reporter dans `AGENTS.md` la procédure de lecture directe de `agent-team/team-config.yaml`. Les alias sont des rôles documentés ; leur disponibilité automatique dépend de l'hôte.
+> Version 4.0. Utilisable en mode **Plugin Natif Antigravity (`agy`) + Control Panel MCP** (`python3 scripts/sync_plugin.py --install-local`) ou installé dans n'importe quel projet via `./install.sh` (en préservant `.agents/skills`).
 
 ---
 
@@ -35,12 +35,13 @@ Exemples de routage : utiliser `discovery` pour cartographier un nouveau dépôt
 
 ---
 
-## 🚦 Lois d'Airain & Protocole d'Intelligence
+## 🚦 Lois d'Airain & Protocole d'IA Agentique
 1. **Clarifier & vérifier avant de deviner** ([Règle 05](./rules/05-intelligence-clarification-and-research.md)) : lire le repo d'abord, poser 2 à 5 questions ciblées (avec recommandation) si le brief est ambigu, consulter l'utilisateur avec options sur les décisions structurantes, et vérifier sur le web / docs officielles / projets existants en citant les sources.
-2. **Zéro code sans GO explicite** : toujours lire le contexte, proposer un plan vérifiable et attendre le GO.
-3. **Maquette validée avant tout code Frontend/Mobile** : `@ux` et `@frontend` proposent une maquette complète ou écran par écran ; **on ne code un écran qu'après validation explicite de sa maquette**.
-4. **Critique business sans complaisance** : `@cfo` et `@growth` challengent activement la rentabilité, le pricing et la viabilité.
-5. **Zéro « Terminé » sans preuve fraîche** : typecheck, tests et builds réellement exécutés et verts.
+2. **Orchestration agentique, subagents & Control Panel MCP** ([Règle 06](./rules/06-agentic-orchestration.md)) : suivre mission, statuts live, handoffs structurés et preuves via `devilgate-control`, paralléliser les subagents indépendants et borner les boucles d'auto-correction à 2 tentatives avant escalade.
+3. **Zéro code sans GO explicite** : toujours lire le contexte, proposer un plan vérifiable et attendre le GO.
+4. **Maquette validée avant tout code Frontend/Mobile** : `@ux` et `@frontend` proposent une maquette complète ou écran par écran ; **on ne code un écran qu'après validation explicite de sa maquette**.
+5. **Critique business sans complaisance** : `@cfo` et `@growth` challengent activement la rentabilité, le pricing et la viabilité.
+6. **Zéro « Terminé » sans preuve fraîche** : typecheck, tests et builds réellement exécutés et verts.
 
 ---
 
